@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Welcome to Hospital Dashboard</h2>
+
+<h3>Book Appointment</h3>
+
+<select id="doctor">
+    <option>Dr. Sharma (Cardiologist)</option>
+    <option>Dr. Patel (Dentist)</option>
+    <option>Dr. Khan (General Physician)</option>
+</select>
+
+<select id="time">
+    <option>10:00 AM</option>
+    <option>12:00 PM</option>
+    <option>3:00 PM</option>
+</select>
+
+<button onclick="book()">Book Appointment</button>
+
+<script>
+function book() {
+    let doctor = document.getElementById("doctor").value;
+    let time = document.getElementById("time").value;
+
+    alert("Appointment booked with " + doctor + " at " + time);
+}
+</script>
+
+</body>
+</html>
